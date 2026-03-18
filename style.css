@@ -1,0 +1,506 @@
+html {
+  font-size: 100%;
+}
+body {
+  background-color: #f0f0f0;
+  color: #000;
+  font-size: 0.875rem;
+}
+a {
+  color: #000;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+li {
+  list-style: none;
+}
+
+.logo {
+  width: 100px;
+  line-height: 1px;
+  margin-right: 50px;
+  
+}
+.logo a {
+  display: block;
+}
+
+.section-title {
+  font-weight: normal;
+  line-height: 1;
+  margin-bottom: 50px;
+}
+
+@media screen and (max-width: 768px) {
+  .section-title {
+    font-weight: 500;
+    margin-bottom: 40px;
+  }
+}
+
+/*
+疑似要素を使って下線を引く
+*/
+.section-title::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background-color: #000;
+  display: block;
+}
+
+.section-title .en {
+  display: block;
+  font-size: 2.25rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 10px;
+}
+.section-title .ja {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 36px;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1032px;
+  padding: 0 16px;
+  margin: 0 auto;
+}
+
+
+/* ヘッダー */
+#header {
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header .inner {
+    display: flex;
+    align-items: center;
+}
+
+@media screen and (max-width: 768px) {
+ #header .inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media screen and (max-width: 768px) {
+ #header .logo {
+    margin-bottom: 10px;
+  }
+}
+
+#header .inner ul {
+    display: flex;  
+
+}
+
+#header .inner li {
+    margin-right: 20px;
+}
+
+#header .contact {
+    background-color:#000;
+    color: #fff;
+    line-height: 80px;
+    width: 200px;
+    height: 80px;
+    text-align: center;
+    display: inline-block;
+}
+
+@media screen and (max-width: 768px) {
+ #header .contact {
+    display: none;
+  }
+}
+
+/* メイン画像 */
+
+.mainvisiual {
+    margin-bottom: 120px;
+}
+.mainvisiual img {
+    width: 100%;
+    height: calc(100vh-80px);
+    object-fit: cover;
+}
+@media screen and (max-width: 768px) {
+ .mainvisiual img {
+   top: 80px;
+   left: 0px;
+   width: 100%;
+   height: 600px;
+ }
+ }
+
+
+   /* News */
+
+#news {
+    margin-bottom: 120px;
+}
+
+@media screen and (max-width: 768px) {
+  #news .section-title .en  {
+    font-weight: 550;
+    margin-bottom: 30px;
+  }
+}
+
+#news ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 768px) {
+  #news ul {
+    flex-direction: column;
+  }
+  }
+
+
+#news .list li {
+  width: calc(100%/3);
+  border-right: solid 1px #000;
+  padding: 10px 20px;
+  padding-bottom: 30px;
+}
+
+@media screen and (max-width: 768px) {
+  #news .list li {
+  border-right: none;
+  width: 100%;
+  }
+}
+
+#news .list li:first-child {
+  padding-left: 0;
+}
+#news .list li:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+@media screen and (max-width: 768px) {
+  #news .list li:not(:first-child) {
+  padding-left: 0;
+}
+}
+
+#news .list li .date-area {
+  margin-bottom: 15px;
+}
+
+@media screen and (max-width: 768px) {
+  #news p {
+   font-size: 18px;
+}
+}
+
+#news .list li .date-area span {
+  width: 50px;
+  height: 20px;
+  line-height: 20px;
+  background-color: #000;
+  color: #fff;
+  display: inline-block;
+  font-size: 0.75rem;
+  margin-left: 10px;
+  text-align: center;
+}
+/* ABOUT */
+
+#about {
+  display: flex;
+  margin-bottom: 120px;
+}
+
+@media screen and (max-width: 768px) {
+  #about {
+    flex-direction: column;
+  }
+}
+
+#about .img {
+    width: 55%;
+}
+
+@media screen and (max-width: 768px) {
+  #about .img {
+    width: 100%;
+  }
+  }
+
+#about .img img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 768px) {
+  #about .img img {
+    width: 100%;
+  }
+  }
+
+#about .text {
+  width: 45%;
+  padding: 180px 5% 0 5%;
+}
+
+@media screen and (max-width: 768px) {
+  #about .text {
+  padding-top: 70px;
+}
+}
+
+@media screen and (max-width: 768px) {
+  #about .section-title .en {
+    font-size: 40px;
+    margin-bottom: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #about .text {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+
+#about .text p {
+  line-height: 2.2;
+}
+
+/* Business */
+
+#business {
+  margin-bottom: 120px;
+}
+
+@media screen and (max-width: 768px) {
+  #business {
+    margin-bottom: 80px;
+  }
+  }
+
+  #business .flex {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10%;
+}
+
+@media screen and (max-width: 768px) {
+  #business .flex {
+    flex-direction: column;
+    padding: 0;
+  }
+}
+
+#business .flex .left {
+  width: 46%;
+  margin-top: 100px;
+}
+@media screen and (max-width: 768px) {
+  #business .flex .left {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+#business .flex .right {
+  width: 46%;
+}
+
+@media screen and (max-width: 768px) {
+  #business .flex .right {
+    width: 100%;
+  }
+}
+
+#business .flex .item:last-child {
+  margin-bottom: 0;
+}
+
+#business .flex .title {
+  margin: 0 0 10px 18px;
+  position: relative; 
+}
+
+#business .flex .item {
+  margin-bottom: 50px;
+}
+
+  #business .flex .item {
+  margin-bottom: 10px;
+  margin-top: 10px;
+  }
+
+/*
+疑似要素でタイトルの横線を引く
+*/
+#business .flex .title::before {
+  content: "";
+  width: 8px;
+  height: 1px;
+  background-color: #000;
+  position: absolute;
+  top: 50%;
+  left: -18px;
+}
+
+
+/* company */
+
+#company {
+  height: 750px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+@media screen and (max-width: 768px) {
+  #company {
+    flex-direction: column;
+    height: auto;
+  }
+}
+
+#company .text {
+  width: 55%;
+  background-color: #fff;
+  padding: 100px 8% 100px 6%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+@media screen and (max-width: 768px) {
+  #company .text {
+    width: 100%;
+    position: static; 
+    padding:50px 10px;
+   }
+  }
+
+#company .img {
+  width: 53%;
+  position: absolute;
+  top: 115px;
+  right: 0;
+}
+
+@media screen and (max-width: 768px) {
+  #company .img {
+    width: 100%;
+    position: static; 
+    margin-top: 20px;
+  }
+}
+
+#company .img img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+#company .info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;  
+}
+
+@media screen and (max-width: 768px) {
+ #company .info {
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 10px;
+ }
+}
+
+#company .info dt {
+  width: 20%;
+  margin-top: 10px;
+}
+/*
+1つめのdtにはmargin-topを設定しない
+*/
+#company .info dt:first-of-type {
+  margin-top: 0;
+}
+#company .info dd {
+  width: 80%;
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  #company .info dd {
+    margin-left: 15px;
+  }
+}
+
+/*
+1つめのddにはmargin-topを設定しない
+*/
+#company .info dd:first-of-type {
+  margin-top: 0;
+}
+#company .info .add {
+  margin-left: 20%;
+}
+
+@media screen and (max-width: 768px) {
+  #company .info .add {
+    margin-left: 14px;
+  }
+}
+
+/* ふったー */
+
+#footer {
+  background-color: #fff;
+  padding-bottom: 20px;
+}
+#footer .flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0;
+}
+
+@media screen and (max-width: 768px) {
+ #footer .flex {
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 10px;
+ }
+}
+
+#footer .flex .logo {
+  margin-right: 0;
+}
+
+@media screen and (max-width: 768px) {
+ #footer .flex .logo {
+  margin-bottom: 10px;
+ }
+}
+
+#footer .copyright {
+  font-size: 0.625rem;
+}
+
+@media screen and (max-width: 768px) {
+  #footer .copyright {
+    margin-bottom: 10px;
+  }
+}
